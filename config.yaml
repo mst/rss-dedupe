@@ -1,0 +1,9 @@
+feeds:
+  - name: ksc
+    url: https://www.ka-news.de/sport/karlsruher-sc/?output=rss
+    guid_pattern: "-([0-9]{7,})$"
+    fetch_interval: 1800
+
+server:
+  host: 0.0.0.0
+  port: 8090
